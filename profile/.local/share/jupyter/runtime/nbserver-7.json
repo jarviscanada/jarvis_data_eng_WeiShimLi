@@ -1,0 +1,12 @@
+{
+  "base_url": "/",
+  "hostname": "0.0.0.0",
+  "notebook_dir": "/home/jovyan",
+  "password": false,
+  "pid": 7,
+  "port": 8888,
+  "secure": false,
+  "sock": "",
+  "token": "39d7f332c742cb64a5dfef753fa481535204f3849ff507ff",
+  "url": "http://0.0.0.0:8888/"
+}
