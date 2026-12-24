@@ -5,7 +5,7 @@ github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_WeiShimLi
 
 # Introduce yourself, your academic and professional background.
 # What excites you about the software industry and your passion. At least 80 words
-summary: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed venenatis a orci ac malesuada. Vivamus ligula elit, viverra eu ante porttitor, blandit convallis augue. Aliquam justo justo, mollis at lacus eu, rutrum finibus est. Vestibulum venenatis purus id accumsan pretium. In efficitur magna nec enim laoreet tincidunt. Ut libero metus, scelerisque nec eros vitae, sagittis pellentesque enim. Donec dictum felis volutpat, vehicula magna eu, imperdiet elit. Phasellus ut velit a massa efficitur faucibus. Sed volutpat, lacus sed sagittis luctus, elit.
+summary: "I am a software developer at Jarvis Consulting Group with a Bachelor of Science in Computer Science from Toronto Metropolitan University. At Jarvis, I have built a Linux monitoring agent with Bash, Docker and PostgreSQL, and analyzed over one million retail transactions with Python and SQL. I also work in hospital operations, where I schedule patients in Epic, coordinate nurse staffing, and build Excel and Power BI reports that help leadership make staffing decisions. Seeing how much hospital teams rely on manual spreadsheets led me to start Staffly, a web app that helps coordinators fill urgent shifts. What excites me about software is sitting down with the people who do the work, understanding their problem, and turning it into a tool that makes their day easier. I want to keep growing as a developer who works across data and backend systems."
 
 # Group your skills by level.
 # Your skills can be anything software related (e.g. language, frameworks, methodologies, software, etc.).
@@ -19,18 +19,23 @@ skills:
     - Git
   # At least 5 skills
   competent:
-    - Donec
-    - fermentum
-    - Donec
-    - fermentum
-    - Donec
+    - Python
+    - Pandas/NumPy
+    - PostgreSQL
+    - Docker
+    - Jupyter Notebook
+    - Matplotlib
+    - Excel
+    - Power BI
   # At least 5 skills
   familiar:
-    - Donec
-    - fermentum
-    - fermentum
-    - fermentum
-    - fermentum
+    - TypeScript
+    - React/Next.js
+    - Prisma
+    - SQLAlchemy
+    - SQL Server
+    - GitHub Actions (CI/CD)
+    - Vitest/Playwright
 
 # List of Jarvis projects
 jarvis_projects:
@@ -38,19 +43,19 @@ jarvis_projects:
     git_url: "/linux_sql"
     # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
+    description: "Developed a Linux monitoring agent that helps an infrastructure team track server hardware and resource usage. Implemented Bash scripts that collect CPU, memory and disk metrics with lscpu, vmstat and df, then store them in a PostgreSQL database with separate tables for hardware specifications and usage readings. Tested each script manually by comparing the stored values with the raw command output. Provisioned PostgreSQL in Docker with a persistent volume, scheduled data collection every minute with crontab, and managed the source code on GitHub using GitFlow."
+  - name: "SQL Practice"
+    git_url: "/sql"
+    description: "Wrote 28 PostgreSQL queries against a country club database of members, facilities and bookings. Covered data modification, inner, outer and self joins, subqueries, aggregation, window functions and string processing, and documented the table definitions and solutions on GitHub. Ran the database in Docker."
   - name: "Core Java Apps"
     git_url: "/core_java"
-    description:
-      - "Twitter App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
-      - "JDBC App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
-      - "Grep App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
+    description: "In progress"
   - name: "Springboot App"
     git_url: "/springboot"
     description: ""
   - name: "Python Data Analytics"
-    git_url: "/python_data_anlytics"
-    description: ""
+    git_url: "/python_data_analytics"
+    description: "Analyzed two years of transactions (about 1.07 million line items and 5,900 customers) in a proof of concept that helps an online gift retailer's marketing team understand customer behaviour. Loaded the data into a PostgreSQL data warehouse and connected it to Jupyter Notebook with SQLAlchemy, running both in Docker containers on a shared network. Cleaned the data with Pandas and NumPy, and used Matplotlib to visualize sales growth, cancelled orders, and new and returning customers. Built a Recency, Frequency, Monetary (RFM) model that groups customers into 10 segments, and recommended marketing actions for them."
   - name: "Hadoop"
     git_url: "/hadoop"
     description: ""
@@ -64,15 +69,15 @@ jarvis_projects:
 # List of personal or academic projects
 # Feel free to add more projects
 highlighted_projects:
-    #project name
-  - name: "Web app for resturant"
+  #project name
+  - name: "Staffly"
     #URL is optional
-    git_url: "https://github.com/jarviscanada/jarvis_profile_builder"
+    git_url: "https://github.com/DanielLi8/Staffly"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
-  - name: "Machine Learning"
+    description: "Developed a full-stack web app that helps hospital coordinators fill urgent open shifts, designed to replace an Excel-based staffing process. Implemented role-based portals, shift bidding, shift swaps and tiered staff outreach by in-app notification and SMS with Next.js, TypeScript, Prisma, PostgreSQL and Twilio. Tested with Vitest and Playwright, automated checks with GitHub Actions, and deployed the app on Vercel."
+  - name: "SQL Sales Reporting Automation"
     git_url:
-    description: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
+    description: "Built a sales reporting solution in SQL Server, using views, stored procedures and parameterized queries to extract sales and customer data by date range. Connected the results to Power BI dashboards and Excel outputs that show revenue trends, monthly growth and customer retention."
 
 #List of professional experience
 #The job description allows hiring managers to understand your job and the technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
@@ -81,43 +86,41 @@ professional_experience:
   #Write your Jarvis role as a professional experience rather than training.
   - title: "Software Developer"
     company: "Jarvis"
-    duration: "2020-present"
+    duration: "2026-present"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Donec mattis sed justo et sagittis. Vestibulum lacinia nulla ipsum. Curabitur imperdiet nibh vitae leo lacinia laoreet. Nullam accumsan, lectus ut maximus ultricies, augue justo egestas mi, vel bibendum felis."
-  - title: "Tutor"
-    company: "XYZ Company"
-    duration: "2019"
-    description: "Donec mattis sed justo et sagittis. Vestibulum lacinia nulla ipsum. Curabitur imperdiet nibh vitae leo lacinia laoreet. Nullam accumsan, lectus ut maximus ultricies, augue justo egestas mi, vel bibendum felis."
+    description: "Develop data and software solutions with Bash, SQL, Python, Docker and PostgreSQL, including a Linux monitoring agent and a retail customer analysis. Work in two-week Agile/Scrum sprints with daily stand-ups, manage code with Git and GitFlow, and submit work for review through GitHub pull requests."
+  - title: "Staffing Administrative Coordinator"
+    company: "Providence Healthcare"
+    duration: "2023-present"
+    description: "Coordinate relief staffing across hospital units with clinical managers and nursing staff, following ONA and CUPE collective agreements. Built an Excel model linked to a Power BI report that uses Epic census data to show nurse-to-patient ratios and projected staffing needs, giving leadership evidence for staffing decisions."
+  - title: "Patient Access Scheduling Clerk"
+    company: "Scarborough Health Network"
+    duration: "2025-present"
+    description: "Schedule patients across multiple clinics in Epic while handling a high volume of calls. Built physician scheduling templates for clinics, and work with clinical staff to resolve scheduling problems and keep patient information accurate and confidential."
+  - title: "Unit Clerk, Emergency Department"
+    company: "Scarborough Health Network"
+    duration: "2025"
+    description: "Supported nurses and physicians in a fast-paced emergency department by keeping patient records up to date in Epic, coordinating communication between clinical teams, and helping patients move through the department while protecting their privacy."
+  - title: "Epic Go-Live Support"
+    company: "University Health Network"
+    duration: "2022"
+    description: "Trained nurses and physicians on the floor during the hospital's move to Epic, focusing on the few tasks they used most, such as charting, finding orders and scanning medication. Explained new workflows in plain language by relating them to the paper process staff already knew."
 
 #List of edcuation
-education: 
-  - school_name: "XYZ university"
-    duration: "2012-2016"
-    degree: "Bachelor of Applied Sciences"
-    department: "Electrical and Computer Engineering"
+education:
+  - school_name: "Toronto Metropolitan University"
+    duration: "Graduated 2025"
+    degree: "Bachelor of Science"
+    department: "Computer Science"
     # optional
-    awards_achievements: 
-      - "Scholarship"
-      - "Dean's List (2015, 2016): Ut enim ad minim veniam"
-      - "GPA: 3.8/4.0"
-  - school_name: "XYZ university"
-    duration: "2016-2018"
-    degree: "Master of Engineering"
-    department: "Electrical and Computer Engineering"
-    awards_achievements: 
+    awards_achievements:
+      - "Best Pitch, Data Dash Hackathon: coordinated a team of four and built the data visualizations within 48 hours"
 
 #Optional section
 others:
-    #category
+  #category
   - title: "Certificates"
     #list of items
     bullets:
-      - "Udacity Machine Learning (2019)"
-  - title: "Awards"
-    bullets:
-      - "Winner"
-  - title: "Activities/Hobbies"
-    bullets:
-      - "Basketball player"
-      - "Competitive gaming"
-      - "Volunteer, ABC Food bank: Ut enim ad minim veniam"
+      - "Medical Terminology Certificate"
+      - "CPR Level C/AED"
