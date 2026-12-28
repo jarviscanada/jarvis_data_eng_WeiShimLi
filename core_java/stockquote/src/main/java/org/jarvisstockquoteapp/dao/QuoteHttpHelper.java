@@ -9,6 +9,13 @@ import org.jarvisstockquoteapp.model.Quote;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import java.io.IOException;
+import java.sql.Timestamp;
+import java.time.Instant;
+import org.jarvisstockquoteapp.model.GlobalQuoteResponse;
+
+import javax.print.DocFlavor;
+
 public class QuoteHttpHelper {
 
     private static final Logger logger = LoggerFactory.getLogger(QuoteHttpHelper.class);
@@ -61,7 +68,33 @@ public class QuoteHttpHelper {
      * @throws IllegalArgumentException if no data was found for the given symbol
      */
     public Quote fetchQuoteInfo(String symbol) throws IllegalArgumentException {
-        // TODO: implement
-        return null;
+        if (symbol == null || symbol.trim().isEmpty()){
+            throw new IllegalArgumentException("Symbol must not be empty");
+        }
+        String url = BASE_URL + "&symbol=" + symbol + "&apikey=" + apiKey;
+
+        Request request = new Request.Builder().url(url).build();
+
+        try (Response response = client.newCall(request).execute()) {
+            if (!response.isSuccessful()) {
+                throw new IOException("Unexpected response code: " + response.code());
+            }
+
+            // Convert the JSON to Java objects, then unwrap the quote
+            String json = response.body().string();
+            Quote quote = mapper.readValue(json, GlobalQuoteResponse.class).getQuote();
+
+            if (quote == null || quote.getTicker() == null || quote.getTicker().isEmpty()) {
+                throw new IllegalArgumentException(
+                        "No quote for " + symbol + " (bad symbol, bad API key or rate limit)");
+            }
+
+            quote.setTimestamp(Timestamp.from(Instant.now()));
+            logger.info("Fetched quote for {}", quote.getTicker());
+            return quote;
+        } catch (IOException e) {
+            throw new IllegalArgumentException("Failed to fetch quote for " + symbol, e);
+        }
     }
 }
+
